@@ -352,7 +352,7 @@ impl Framework {
                 self.app.right_line,
                 "F1 Help · F9 Cells / Graphics"
             )),
-        ));
+        ).footer());
         let mut view = View::new(Node::column("application", children));
         view.modal = self.dialog();
         view
