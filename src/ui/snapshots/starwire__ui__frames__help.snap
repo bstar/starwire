@@ -2,7 +2,7 @@
 source: src/ui/frames.rs
 expression: "render(&mut app, 100, 30)"
 ---
-╔═ S T A R / W I R E ════════════════════════════════════════════════════════════════════ sources ═╗
+╔═ star/WIRE ════════════════════════════════════════════════════════════════════════════ sources ═╗
 ║         ╔═ KEYS ═══════════════════════════════════════════════════════════════════════╗ refresh ║
 ║▸ sources║  navigation                         lists                                    ║5 unread ║
 ║● All    ║  tab           next module          click                move the cursor     ║       5 ║

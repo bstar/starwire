@@ -137,9 +137,8 @@ pub fn words(module: ModuleId) -> Vec<Word> {
     }
 }
 
-/// The application's name as the top of the window says it, letter-spaced,
-/// exactly as the rest of the family says its own.
-pub const HEADING: &str = "S T A R / W I R E";
+/// Compact app wordmark.
+pub const HEADING: &str = "star/WIRE";
 
 /// Cut a string to `width` columns by taking out its middle, so both ends
 /// survive: a long headline keeps the part that says what it is about and

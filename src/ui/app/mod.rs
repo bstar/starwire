@@ -1942,7 +1942,7 @@ mod tests {
     fn a_new_app_draws_the_heading_the_fixture_and_the_help_hint() {
         let (mut app, _fk, _dir) = app();
         let text = draw(&mut app);
-        assert!(text.contains("S T A R / W I R E"), "{text}");
+        assert!(text.contains("star/WIRE"), "{text}");
         assert!(
             text.contains("Hacker News") || text.contains("Tech"),
             "{text}"
